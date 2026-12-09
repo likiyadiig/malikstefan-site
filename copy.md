@@ -8,7 +8,7 @@ Headline: Make a report written by several people sound like one.
 
 Subhead: For evaluation consultants. Every edit comes back as a Word tracked change, with a comment wherever the meaning might shift.
 
-Primary button: Try it (links to https://app.malikstefan.com)
+Primary button: Get started, €15/month (links to https://app.malikstefan.com)
 
 Secondary link: See a before and after example (links to https://app.malikstefan.com/#example)
 
@@ -55,7 +55,7 @@ Report Harmonizer
 - Cancel any time
 - Full refund within 14 days of a charge (link "refund policy" to https://app.malikstefan.com/terms)
 
-Button: Try it (links to https://app.malikstefan.com)
+Button: Get started (links to https://app.malikstefan.com)
 
 ## 5. Questions
 
