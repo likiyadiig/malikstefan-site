@@ -48,6 +48,7 @@ Heading: Pricing
 
 Report Harmonizer
 15 euros per month
+As many reports as you need each month.
 
 - Turn multi-author Word reports into one voice
 - Every change returned as a Word tracked change
